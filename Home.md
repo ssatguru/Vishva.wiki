@@ -1,4 +1,4 @@
-NOTE: Some part of this wiki is outdated.
+WARNING: Some part of this wiki is outdated.
 
 Welcome to the Vishva Wiki.
 
