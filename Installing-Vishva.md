@@ -2,9 +2,9 @@ __Note:__ If you just want to view a world, you do not have to install anything.
 
 The install is pretty straightforward - download a zip file, unzip it and you are done.
 
-You get the zip file from Vishva's github release site [https://github.com/ssatguru/Vishva/releases](https://github.com/ssatguru/Vishva/releases)
+You get the zip file from Vishva's github release site [https://github.com/ssatguru/Vishva.ts/releases](https://github.com/ssatguru/Vishva/releases)
 
-Here is the link  for latest realse zip file [https://github.com/ssatguru/Vishva/archive/v0.4.0.zip](https://github.com/ssatguru/Vishva/archive/v0.4.0.zip)
+Here is the link  for latest realse zip file [https://github.com/ssatguru/Vishva.ts/archive/v2.0.0.zip](https://github.com/ssatguru/Vishva/archive/v0.4.0.zip)
 
 On unzipping you will see the following folder structure and files
 ```
