@@ -20,7 +20,7 @@ As you will recollect from "Saving your world" section all the worlds are locate
 
 ### default world and disabling edit
 
-You can also specify a default world and prevent users from editing your world.
+You can specify a default world and also prevent users from editing a world.
 The default world is loaded when no "?world=" parm is given in the url.
 ```
 http://localhost:8080/index.html
