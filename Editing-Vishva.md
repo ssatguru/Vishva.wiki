@@ -12,7 +12,7 @@ Press keys "1", "2" or "3" to switch between move, rotate and scale mode.
 Press "F" to focus on the object to check it out in detail, as explained in the section on "Navigating Vishva".
 
 Once you are done editing press "ESC" key to deselect the item.  
-Press "ESC" again to focus on your Avatar.
+Press "ESC" again to switch focus back onto your Avatar.
 
 You can also select multiple items. To do this press the "Ctrl" key while right mouse clicking an object. Any object so selected will appear with a red outline around it. You can now perform various operations on these multi-selected items ( Parent the Mesh, Clone, Delete as explained below). Press "Esc" to deselect all of them.
 
