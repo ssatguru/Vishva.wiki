@@ -15,22 +15,16 @@ http://localhost:8080/index.html?world=myWorld
 
 Vishav would load the file "myWorld.js" from the worlds foder.
 
-As you will recollect from "Saving your world" section all the worlds are located under 
+As you will recollect from "Saving your world" section all the worlds are located under "vishva/worlds" folder.
 
-"vishva/worlds" folder.
-
-So this config file just says there is a world called "demo" which is located at 
-
-vishva/worlds/demos/demo1/demo.js"
-
-The __"editEnabled"__ property tells Vishva if it should allow users to edit the world or download from the world.
-
-If set to false the user will not see the UI and nor will he be able to select any item for edit.
-
-The sensors and actuators  attached to objects will ofcourse continue to work
 
 ### default world and disabling edit
-You can also specify a default world.This is the world which is loaded when no "?world=" parm is given in the url.
+
+You can also specify a default world and prevent users from editing your world.
+The default world is loaded when no "?world=" parm is given in the url.
+```
+http://localhost:8080/index.html
+```
 This world is specified in the __"config.js"__ which is also located under "webapp" folder.
 
 Here is how it looks
@@ -40,13 +34,12 @@ var defaultWorld = "demo";
 var noEditWorlds = ["demo3","demo4"];
 ```
 
-This tells the Vishva that it should load  the "demo" world if no world was specified in the url.
+To prevent users from editing a world add the name of the world to the "noEditWorlds" list.
+So in the example above worlds demo3.js and demo4.js will be uneditable.
 
 ### creating an empty new world
 
-If you specify a world and Visvha is unable to locate the world in the "worlds.js" file then it will create an empty new world.
-
-If you do not specify a world and your "config.js" does not provide a default world then  too, Visha will create an empty new world.
+If you do not specify a world and your "config.js" does not provide a default world then Visha will create an empty new world.
 
 You can explicitly ask Vishva to create an empty new world by specifying "world=empty" in the URL.
 
