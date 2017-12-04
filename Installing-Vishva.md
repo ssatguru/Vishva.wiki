@@ -20,7 +20,7 @@ The only folder of interest is the “public_html” folder. You can delete the 
 
 Under “public_html”you will see the following folders and files
 ```
-webapp
+public_html
 	js
 	lib
 	vishva
