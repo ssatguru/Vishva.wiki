@@ -1,5 +1,3 @@
-WARNING: Some part of this wiki is outdated.
-
 Welcome to the Vishva Wiki.
 
 [Installing Vishva](Installing-Vishva)
