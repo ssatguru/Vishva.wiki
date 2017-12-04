@@ -13,23 +13,7 @@ Example
 http://localhost:8080/index.html?world=myWorld
 ```
 
-But how do you relate "myWorld" to a babylon scene file.
-
-This is where another configuration file called __"worlds.js"__ enters into the picture.
-
-This file is located under the root "webapp" folder and  looks like below
-```
-var worlds={
-		"demo":{
-			"worldFolder":"demos",
-			"sceneFolder":"demo1",
-			"sceneFile":"demo",
-			"editEnabled":true
-		}
-};
-```
-
-This is the "worlds.js" file that you get when you download Vishva.
+Vishav would load the file "myWorld.js" from the worlds foder.
 
 As you will recollect from "Saving your world" section all the worlds are located under 
 
