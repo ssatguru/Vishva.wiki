@@ -15,7 +15,7 @@ http://localhost:8080/index.html?world=myWorld
 
 Vishav would load the file "myWorld.js" from the worlds foder.
 
-As you will recollect from "Saving your world" section all the worlds are located under "vishva/worlds" folder.
+As you will recollect from "Saving your world" section all the worlds are saved under "vishva/worlds" folder.
 
 
 ### default world and disabling edit
