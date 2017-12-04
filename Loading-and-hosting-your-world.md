@@ -25,7 +25,7 @@ The default world is loaded when no "?world=" parm is given in the url.
 ```
 http://localhost:8080/index.html
 ```
-This world is specified in the __"config.js"__ which is also located under "webapp" folder.
+This world is specified in the __"config.js"__ which is also located under "public_html" folder.
 
 Here is how it looks
 
