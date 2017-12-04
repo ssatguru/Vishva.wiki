@@ -1,7 +1,6 @@
 You can save your world anytime by clicking the "save" button in the menu.
 
-On clicking "save" button Vishva provides a link to download your world file and lets you decide where and how you want to save them. As we have mentioned before, in Vishva there are no server components, every thing runs in the browser.
-Because the browser does not have access to your disk it cannot save anything to the disk.
+On clicking "save" button Vishva would popup a dialog box with a link to download your world file.  As we have mentioned before, in Vishva there are no server components, every thing runs in the browser. Because the browser does not have access to your disk it cannot save anything to the disk. Instead it provides a link and lets you decide where and how you want to save the file.
 
 You would normally right click the link and do a save as. 
 You should then save the file under the "worlds" folder.  
@@ -17,15 +16,10 @@ webapp
              assets
              internal
              worlds 
+                    demo.js
 ```
 When you download Vishva, it comes with a small demo world. 
-The "worlds" folder looks like this
-
-```
-             worlds 
-                  demo.js
-
-```
+You can see that under the "worlds" folder.
 
 These world files are just standard Babylon scene file with some additional Vishva specific data added to them.
 Vishva stores your settings and all your sensors and actuators data in these files.
