@@ -1,12 +1,12 @@
 ### about
 Sensors and Actuators provide a quick and easy way to add behaviors to your scene without doing any coding.  
 Sensors and Actuators can be attached to any object in the world.  
-Sensors make objects sensitive to certain events or happenings in the world and when those events or happenings happens the sensors emit a signal ( a signal is any arbitrary string).  
-Actuators make objects do something whenever a signal is emitted in the world.
+A Sensor makes the object to which it is attached sensitive to certain events or happenings in the world and when those events or happenings happens the sensor emits a signal ( a signal is any arbitrary string).  
+Actuators makes the object to which it is attached do something whenever a sensor signal emits a signal it recoqnizes.
 
-Here is a simple example.
-
-Attach a "touch sensor" to an object and set the signal id to, lets say, "foo"
+Here is a simple example.  
+Lets say you want to rotate an object when it is clicked.  
+Attach a "touch sensor" to an object and set the signal id to, lets say, "foo".  
 This "sensor" makes an object sensitive to a mouse click. So now whenever the user clicks the object, the object will emit the signal "foo".
 
 Attach a "rotator actuator" to another object and set its signal id to "foo".
