@@ -23,44 +23,21 @@ So this config file just says there is a world called "demo" which is located at
 
 vishva/worlds/demos/demo1/demo.js"
 
-To add your world just add it in this file
-```
-var worlds={
-		"demo":{
-			"worldFolder":"demos",
-			"sceneFolder":"demo1",
-			"sceneFile":"demo",
-			"editEnabled":true
-		},
- "myWorld:{
-			"worldFolder":"italy",
-			"sceneFolder":"rome",
-			"sceneFile":"colosseum",
-			"editEnabled":true
-		}
-};
-```
-Thus "myWorld" is  "vishva/worlds/italy/rome/colosseum.js".
-
 The __"editEnabled"__ property tells Vishva if it should allow users to edit the world or download from the world.
 
 If set to false the user will not see the UI and nor will he be able to select any item for edit.
 
 The sensors and actuators  attached to objects will ofcourse continue to work
 
-### default world
-You can also specify a default world. 
-
-This is the world which is loaded when no "?world=" parm is given in the url.
-
+### default world and disabling edit
+You can also specify a default world.This is the world which is loaded when no "?world=" parm is given in the url.
 This world is specified in the __"config.js"__ which is also located under "webapp" folder.
 
 Here is how it looks
 
 ```
-config={
-	"world":"demo"
-};
+var defaultWorld = "demo";
+var noEditWorlds = ["demo3","demo4"];
 ```
 
 This tells the Vishva that it should load  the "demo" world if no world was specified in the url.
@@ -82,8 +59,6 @@ You can then start to flesh out this world .
 If you already have a BabylonJS scene file, may be created using some other software, you can use that too, to create your world. 
 
 Change the filetype from ".babylon" to ".js" and save it in a new or existing world folder.
-
-Add necessary entries to "worlds.js" config file .
 
 Load it like any other Vishva world.
 
