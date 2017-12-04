@@ -51,7 +51,7 @@ You can then start to flesh out this world .
 
 If you already have a BabylonJS scene file, may be created using some other software, you can use that too, to create your world. 
 
-Change the filetype from ".babylon" to ".js" and save it in a new or existing world folder.
+Change the filetype from ".babylon" to ".js" and save it in the worlds folder.
 
 Load it like any other Vishva world.
 
