@@ -38,7 +38,7 @@ See [here for some helpful information](https://github.com/mrdoob/three.js/wiki/
 
 If you got your world up and running then everything is good and in the next section we will explore how to navigate the world.
 
-Before we do that, lets quickly review the files and folders you see under the "webapp" folder.
+Before we do that, lets quickly review the files and folders you see under the "public_html" folder.
 We will go through some of them in detail later on, as you will have to modify some of them.
 
 * "js" folder - this contains the Visha Javascript files. You won't have to do anything with them until and unless you want to modify the source code or see how things work
