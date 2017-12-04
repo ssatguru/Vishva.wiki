@@ -4,14 +4,15 @@ To do so right click any object you want to edit.
 
 Two things will happen when you do that.
 * an edit control with three edit axes would appear on the object
-* an edit dialog box would open up (if you do not like the edit box opening up automatically on selecting an item you can change this behavior from the setting menu. (Note: settings is on TODO list)).You can close the edit dialog box and open it up anytime from the menu
+* an edit dialog box would open up (if you do not like the edit box opening up automatically on selecting an item you can change this behavior from the setting menu. You can close the edit dialog box and open it up anytime from the menu
 
 You can now use the three axes to move, rotate or scale the object.
 Press keys "1", "2" or "3" to switch between move, rotate and scale mode.
 
 Press "F" to focus on the object to check it out in detail, as explained in the section on "Navigating Vishva".
 
-Once you are done editing press "ESC" key to deselect the item.
+Once you are done editing press "ESC" key to deselect the item.  
+Press "ESC" again to focus on your Avatar.
 
 You can also select multiple items. To do this press the "Ctrl" key while right mouse clicking an object. Any object so selected will appear with a red outline around it. You can now perform various operations on these multi-selected items ( Parent the Mesh, Clone, Delete as explained below). Press "Esc" to deselect all of them.
 
