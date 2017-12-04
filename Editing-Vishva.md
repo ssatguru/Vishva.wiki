@@ -4,7 +4,7 @@ To do so right click any object you want to edit.
 
 Two things will happen when you do that.
 * an edit control with three edit axes would appear on the object
-* an edit dialog box would open up (if you do not like the edit box opening up automatically on selecting an item you can change this behavior from the setting menu. You can close the edit dialog box and open it up anytime from the menu
+* an edit dialog box would open up (if you do not like the edit box opening up automatically on selecting an item you can change this behavior from the setting menu). You can close the edit dialog box and open it up anytime from the menu
 
 You can now use the three axes to move, rotate or scale the object.
 Press keys "1", "2" or "3" to switch between move, rotate and scale mode.
