@@ -2,8 +2,7 @@ You can save your world anytime by clicking the "save" button in the menu.
 
 When you click the "save" button, Vishva would popup a dialog box with a link to download your world file.  As we have mentioned before, in Vishva there are no server components, every thing runs in the browser. Because the browser does not have access to your disk it cannot save anything to the disk. Instead it provides a link and lets you decide where and how you want to save the file.
 
-You would normally right click the link and do a save as. 
-You should then save the file under the "worlds" folder.  
+You would normally right click the link and select "save as" and save the file under the "worlds" folder.  
 If you are editing an existing world you might want to save the file over the existing world file. 
 
 Here is Vishva's folder structure again
