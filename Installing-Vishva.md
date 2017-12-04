@@ -9,15 +9,16 @@ Here is the link  for latest realse zip file [https://github.com/ssatguru/Vishva
 On unzipping you will see the following folder structure and files
 ```
 Vishva-master
-	src
-	webapp
+	public_html
+        src
 	.gitignore
-	pom.xml
 	README.md
+        _config.yml
+        package.json
 ```
-The only folder of interest is the “webapp” folder. You can delete the rest if you want.
+The only folder of interest is the “public_html” folder. You can delete the rest if you want.
 
-Under webapp you will see the following folders and files
+Under “public_html”you will see the following folders and files
 ```
 webapp
 	js
@@ -26,7 +27,6 @@ webapp
 	assets.js
 	config.js
 	index.html
-	worlds.js
 ```
 The webapp contains a small world. Opening “index.html” will start and display that world.
 
@@ -47,7 +47,6 @@ We will go through some of them in detail later on, as you will have to modify s
 * "assets.js" file - this tells Vishva all the assets it needs to make available to the user. You will have to edit this file every time you add an asset to the "vishva" folder
 * "config.js" file - this is the configuration file for Vishva. For now it only tells Vishva which world to load by default.
 * "index.html" file - this starts up Vishva.
-* "worlds.js" file - this describe all the worlds which Vishva can bring up. Every time you create a new world you will have to add an entry in this file.
 
 
 
