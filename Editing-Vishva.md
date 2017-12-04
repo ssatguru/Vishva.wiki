@@ -18,7 +18,8 @@ You can also select multiple items. To do this press the "Ctrl" key while right 
 
 While an object is selected you can perform various operations on it, as listed in the edit dialog box.
 
-__NOTE: The below information is outdated__  
+__NOTE: The below information is outdated. The new edit dialog has lot more functionalities than those listed below__  
+
 Lets look at each of these operations.
 
 | operation         | description |
