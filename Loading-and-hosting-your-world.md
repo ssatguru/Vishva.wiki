@@ -35,7 +35,7 @@ var noEditWorlds = ["demo3","demo4"];
 ```
 
 To prevent users from editing a world add the name of the world to the "noEditWorlds" list.
-So in the example above worlds demo3.js and demo4.js will be uneditable.
+So in the above example, worlds demo3.js and demo4.js will be uneditable.
 
 ### creating an empty new world
 
