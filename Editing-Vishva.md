@@ -1,6 +1,6 @@
 You can edit any of the objects inside Vishva.
 
-To do so right click the object you want to edit.
+To do so press "ALT" key and mouse right click the object you want to edit.
 
 Two things will happen when you do that.
 * an edit control with three edit axes would appear on the object
