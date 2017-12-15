@@ -29,7 +29,7 @@ You can, of course, move you avatar towards an object, maybe in the first person
 
 A better way is to select the object and then focus the camera on it.
 
-To select an object, right click the object.
+To select an object, press "ALT" key and right click the object with mouse.
 
 When you do this three edit axes will appear on the object.
 
@@ -39,7 +39,7 @@ Pressing mouse left key and dragging the mouse will now move the camera around t
 
 Pressing "CTL" key and dragging your mouse up/down or left/right, with any mouse key pressed, will pan the camera up/down or left/right. (If this does not happen then you probably forgot to focus on the object, press "F" to do that).
 
-To shift focus back to your avatar either deselect the object or move your avatar.
+To shift focus back to your avatar press "ESC" key twice or move your avatar.
 
 To deselect the object press the "ESC" key.
 
