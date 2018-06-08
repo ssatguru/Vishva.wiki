@@ -41,7 +41,7 @@ Making an asset avaiable to Vishva consist of the following three steps.
   
 2) Run a small nodejs program to update the "vishaFiles.js " file.   
    (As this is a nodejs program, you would ofcourse need nodejs which you if you haven't installed already can be installed from https://nodejs.org/en/)  
-   The program is called "updateAssets.js" and is available under the "vishva" folder shown above.  
+   The program is called "updateAssets.js" and is available under the "vishva" folder as shown above.  
    To run the program run the following command from console (a dos window under Windows)  
    ```
    node updateAssets.js 
