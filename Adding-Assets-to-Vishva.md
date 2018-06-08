@@ -20,6 +20,11 @@ webapp
              assets
              internal
              worlds 
+
+             config.js  
+             u.bat  
+             updateAssets.js
+             vishvaFiles.js
 ```
 
 All your assets will go under the "assets" folder.
@@ -33,7 +38,14 @@ All your assets will go under the "assets" folder.
 Making an asset avaiable to Vishva consist of the following three steps.
 
 1) Copy or move your assets to under the "assets" folder or a sub folder under it. 
+  
 2) Run a small nodejs program to update the "vishaFiles.js " file 
+   (As this is a nodejs program, you would ofcourse need nodejs which you if you haven't installed already can be installed from https://nodejs.org/en/)
+   The program is called "updateAssets.js" and is available under the "vishva" folder shown above. 
+   To run the program run the following command from console (a dos window under Windows) 
+   node updateAssets.ja
+   Windows user can double click the u.bat file to run this.
+   
 3) refresh Vishva. 
 
 
