@@ -2,7 +2,7 @@ You can bring any .babylon,.obj, .gltf or .glb  asset into Vishva.
 So, for example you can build a 3D asset in blender, export it as a .babylon file and add it as a Vishva's asset.
 Once a Vishva's asset, the object can be pulled into any Vishva's world.
 
-The steps to adding objects to Vishva are simple , they just involve adding files and folders in the appropriate places.
+The steps to adding objects to Vishva are simple , they just involve adding files and folders into appropriate places.
 The steps though simple are manual.
 Remember that Vishva does not have any server component. 
 Every thing runs inside the browser. 
