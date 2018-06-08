@@ -24,8 +24,8 @@ public_html
 	js
 	lib
 	vishva
-	assets.js
 	config.js
+        u.bat
 	index.html
 ```
 The webapp contains a small world. Opening “index.html” will start and display that world.
