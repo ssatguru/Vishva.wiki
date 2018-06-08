@@ -45,7 +45,7 @@ Making an asset avaiable to Vishva consist of the following three steps.
    To run the program run the following command from console (a dos window under Windows)  
 ```
    node updateAssets.js 
-```
+```   
    Windows user can double click the u.bat file to run this.  
    This will update the "vishaFiles.js " file. This file is used by Vishva to figure out all the assets available to it.
  
