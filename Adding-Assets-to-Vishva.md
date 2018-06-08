@@ -13,7 +13,7 @@ and thus has to be done manually.
 Let review Vishva's folder structure
 
 ```
-webapp
+public_html
 	js
 	lib
 	vishva
