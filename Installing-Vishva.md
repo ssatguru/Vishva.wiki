@@ -24,8 +24,6 @@ public_html
 	js
 	lib
 	vishva
-	config.js
-        u.bat
 	index.html
 ```
 The webapp contains a small world. Opening “index.html” will start and display that world.
@@ -44,8 +42,6 @@ We will go through some of them in detail later on, as you will have to modify s
 * "js" folder - this contains the Visha Javascript files. You won't have to do anything with them until and unless you want to modify the source code or see how things work
 * "lib" folder - this contains various libraries required by Vishva. These include babylonjs, jquery, jqueryui,edit control, water material, color picker. Again nothing you need to interact with directly
 * "vishva" folder - this is your most important folder. this contains all the assets you will use in your world, the worlds themselves and some internal assets used by Vishva. You will be adding assets and worlds here. We will come back to this later on
-* "assets.js" file - this tells Vishva all the assets it needs to make available to the user. You will have to edit this file every time you add an asset to the "vishva" folder
-* "config.js" file - this is the configuration file for Vishva. For now it only tells Vishva which world to load by default.
 * "index.html" file - this starts up Vishva.
 
 
