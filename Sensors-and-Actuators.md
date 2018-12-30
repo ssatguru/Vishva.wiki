@@ -52,13 +52,13 @@ select the object  you want to add sensor or actuator to.
 
 from the edit dialog box select "Sensors & Actuators"
 
-another dialog box will open up with two tabs - one for selector another for actuator
+another dialog box will open up with two tabs - one for sensors and another for actuator
 
-each has a drop down box with a list of available sensor and actuators
+each has a drop down menu with a list of available sensors and actuators
 
 select one and click add button to add one with default properties
 
-click edit to edit various properties 
+click edit to edit properties 
 
 note: when an object is selected, sensors or actuators on that object are disabled. They get re-activated the moment you deselect the object.
 
