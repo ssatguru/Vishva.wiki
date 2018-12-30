@@ -4,9 +4,9 @@ Sensors and Actuators can be attached to any object in the world.
 A Sensor makes the object, to which it is attached, sensitive to certain events or happenings in the world and when those events or happenings happen, the sensor emits a signal ( a signal is any arbitrary string).  
 An Actuator makes the object, to which it is attached, do something whenever something emits a signal it recognizes.
 
-Here is a simple example.  
+Here is a simple example. 
 Lets say you want to rotate an object "A" when the user clicks an object "B". 
-Attach a "touch sensor" to an object "B" and set that sensor's signal id to some string, say "foo".  
+Attach a "touch sensor" to object "B" and set that sensor's signal id to some string, say "foo".  
 The "touch sensor" will make this object sensitive to mouse clicks and whenever the user clicks this object, the sensor will emit the signal "foo".
 
 Now attach a "rotator actuator" to object "A" and set its signal id to "foo" too.
