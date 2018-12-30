@@ -7,10 +7,10 @@ Actuators makes the object, to which it is attached, do something whenever a sen
 Here is a simple example.  
 Lets say you want to rotate an object when it is clicked.  
 Attach a "touch sensor" to an object and set the signal id to, lets say, "foo".  
-The "sensor" makes an object sensitive to a mouse click. So now whenever the user clicks the object, the object will emit the signal "foo".
+The "touch sensor" will make the object sensitive to a mouse click and whenever the user clicks the object, the object will emit the signal "foo".
 
-Attach a "rotator actuator" to another object and set its signal id to "foo".
-This will make the actuator rotate the object whenever something emits the signal "foo".
+Attach a "rotator actuator" to another object and set its signal id to "foo" too.
+The "rotator actuator" will rotate the object whenever something emits the signal "foo".
 
 So now whenever  the user clicks the first object the second object will rotate.
 
