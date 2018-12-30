@@ -2,7 +2,7 @@
 Sensors and Actuators provide a quick and easy way to add behaviors to your scene without doing any coding.  
 Sensors and Actuators can be attached to any object in the world.  
 A Sensor makes the object, to which it is attached, sensitive to certain events or happenings in the world and when those events or happenings happens the sensor emits a signal ( a signal is any arbitrary string).  
-Actuators makes the object, to which it is attached, do something whenever a sensor emits a signal it recognizes.
+Actuators makes the object, to which it is attached, do something whenever a something emits a signal it recognizes.
 
 Here is a simple example.  
 Lets say you want to rotate an object when it is clicked.  
