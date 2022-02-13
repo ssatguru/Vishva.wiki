@@ -1,5 +1,3 @@
-Warning : Not up to date 
-
 [Home](https://github.com/ssatguru/Vishva/wiki)   
 
 [Installing Vishva](Installing-Vishva)
