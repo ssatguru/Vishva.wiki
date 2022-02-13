@@ -1,5 +1,7 @@
 Welcome to the Vishva Wiki.
 
+(warning : not up to date )
+
 [Installing Vishva](Installing-Vishva)
 
 [Navigating Vishva](Navigating-Vishva)
