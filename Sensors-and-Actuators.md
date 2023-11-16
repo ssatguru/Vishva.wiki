@@ -6,7 +6,7 @@ An Actuator makes the object, to which it is attached, do something whenever som
 
 Here is a simple example.  
 Lets say you want to rotate an object "A" when the user clicks an object "B".  
-Attach a rotate actuator to "A" and a click sensor to "B".  
+Attach a "rotate actuator" to "A" and a "click sensor" to "B".  
 Set the signal id in both to the SAME string say "foo".  
 So now whenever the user clicks "B", "B"'s click sensor will sense that and emit a signal "foo" which will be recognized by the rotate actuator in "A" and it will rotate "A"
 
